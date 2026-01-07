@@ -81,7 +81,7 @@
     "eslint": "^9.25.0",
     "eslint-config-expo": "~9.2.0",
     "expo-device": "^7.1.4",
-    "pnpm": "^10.13.1",
+    "pnpm": "^10.27.0",
     "react-query-external-sync": "^2.2.3",
     "socket.io-client": "^4.8.1",
     "typescript": "~5.8.3"
